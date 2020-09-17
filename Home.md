@@ -2,6 +2,8 @@
 
 Building MoonJIT for Ashita consists of a few basic steps and requirements. Below you can find a short tutorial to help get you up and running quickly.
 
+_**Please Note:** If you are an addon developer, or building an addon library, you should **NOT** be self-building our Lua library. You should use the library included in the Ashita SDK! This ensures your linking matches ours and does not cause any runtime errors/issues. Users should only be building this library manually if they plan to submit custom changes, additional libraries to be included in our `luaex` repo, or similar._
+
 ### Prerequisites
 
   * Microsoft Visual Studio 2019 16.7 or newer.
